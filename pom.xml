@@ -33,7 +33,7 @@
         <javafx.version>21.0.2</javafx.version>
         <!-- Document Parsers -->
         <pdfbox.version>3.0.2</pdfbox.version>
-        <poi.version>5.2.5</poi.version>
+        <poi.version>5.4.0</poi.version>
         <!-- Database Drivers -->
         <sqlite.version>3.45.2.0</sqlite.version>
         <sqlite.dialect.version>0.1.5</sqlite.dialect.version>
