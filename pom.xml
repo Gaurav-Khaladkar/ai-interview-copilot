@@ -37,7 +37,7 @@
         <!-- Database Drivers -->
         <sqlite.version>3.45.2.0</sqlite.version>
         <sqlite.dialect.version>0.1.5</sqlite.dialect.version>
-        <postgresql.version>42.7.3</postgresql.version>
+        <postgresql.version>42.7.12</postgresql.version>
         <!-- JWT & Security -->
         <jjwt.version>0.12.5</jjwt.version>
         <!-- OpenAPI Swagger -->
