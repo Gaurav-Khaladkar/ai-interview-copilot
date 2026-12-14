@@ -43,7 +43,7 @@
         <!-- OpenAPI Swagger -->
         <springdoc.version>2.5.0</springdoc.version>
         <!-- Jackson -->
-        <jackson.version>2.16.1</jackson.version>
+        <jackson.version>2.18.11</jackson.version>
         <!-- Testing -->
         <junit.version>5.10.2</junit.version>
         <mockito.version>5.11.0</mockito.version>
